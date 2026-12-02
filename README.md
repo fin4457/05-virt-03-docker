@@ -25,6 +25,9 @@ CTRL+C отправляет этому процессу сигнал преры�
 
 ## Задача 5
 
+
+После удаления compose.yaml (в котором через include подключался portainer) Docker compose вывел предупреждение Found orphan containers ([task5-portainer-1]) for this project.  
+Контейнер task5-portainer-1 всё ещё запущен в рамках этого проекта, но его описание тсутствует в текущем файле конфигурации (docker-compose.yaml), поэтому сompose считает его потерявшим привязку (orphan) и предлагает запустить команду с флагом --remove-orphans, чтобы автоматически остановить и удалить такие лишние контейнеры.  
 ![alt text](https://github.com/fin4457/05-virt-03-docker/blob/main/images/task6.png)
 ![alt text](https://github.com/fin4457/05-virt-03-docker/blob/main/images/task6_1.png)
 ![alt text](https://github.com/fin4457/05-virt-03-docker/blob/main/images/task6_2.png)
