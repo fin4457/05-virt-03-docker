@@ -2,6 +2,7 @@
 ## Задача 1
 
 https://hub.docker.com/repository/docker/fin44/custom-nginx/general  
+https://hub.docker.com/r/fin44/custom-nginx  
 
 ## Задача 2
 1. Запустите ваш образ custom-nginx:1.0.0 командой docker run в соответвии с требованиями:
