@@ -6,7 +6,7 @@ https://hub.docker.com/r/fin44/custom-nginx
 
 ## Задача 2
 
-![alt text](https://github.com/fin4457/05-virt-03-docker/tree/main/images/task2.jpg)
+![alt text](https://github.com/fin4457/05-virt-03-docker/tree/main/images/task2.png)
 
 
 ## Задача 3
